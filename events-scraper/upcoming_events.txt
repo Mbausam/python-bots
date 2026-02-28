@@ -1,0 +1,5 @@
+Time: 2026-01-27T17:00:00+00:00 | Event: PyLadies Amsterdam: Robotics beginner class with MicroPython
+Time: 2026-01-31T00:00:00+00:00 | Event: Python Devroom @ FOSDEM 2026
+Time: 2026-02-20T00:00:00+00:00 | Event: PyCon Namibia 2026
+Time: 2026-02-21T00:00:00+00:00 | Event: PyCon mini Shizuoka 2026
+Time: 2026-02-21T00:00:00+00:00 | Event: Python BarCamp Karlsruhe 2026
